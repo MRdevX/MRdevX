@@ -208,6 +208,7 @@ function skyline() {
 }
 
 function capo() {
+  const counts = JSON.parse(readFileSync(join(root, "scripts/data/capo.json"), "utf8"));
   const W = 840;
   const H = 430;
   const INK = "#1C1C1E";
@@ -292,7 +293,7 @@ function capo() {
       </g>
       <text x="150" y="92" fill="${CREAM}" style="font-family:${SERIF};font-size:64px;font-weight:700;letter-spacing:-1px">capo</text>
       <text x="152" y="122" fill="${CREAM}" fill-opacity=".8" style="font-family:${SERIF};font-size:18px;font-style:italic">Your crew for Claude Code. Gabagool not included.</text>
-      <text x="${W - 40}" y="64" text-anchor="end" fill="${GOLD}" style="font-family:${MONO};font-size:12px;letter-spacing:2px">27 SKILLS · 10 AGENTS</text>
+      <text x="${W - 40}" y="64" text-anchor="end" fill="${GOLD}" style="font-family:${MONO};font-size:12px;letter-spacing:2px">${counts.skills} SKILLS · ${counts.agents} AGENTS</text>
       <text x="${W - 40}" y="84" text-anchor="end" fill="${CREAM}" fill-opacity=".55" style="font-family:${MONO};font-size:11px">Linear · Jira · GitHub issues</text>
       <rect x="40" y="150" width="${W - 80}" height="38" rx="8" fill="#000" fill-opacity=".35" stroke="${CREAM}" stroke-opacity=".18"/>
       <text x="58" y="174" fill="${GOLD}" style="font-family:${MONO};font-size:14px">&gt;</text>

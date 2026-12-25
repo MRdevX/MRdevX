@@ -12,7 +12,7 @@
 
 <img src="assets/h-capo.svg" width="100%" alt="capo">
 
-<a href="https://github.com/MRdevX/capo"><img src="assets/capo.svg" width="100%" alt="capo: your crew for Claude Code. Gabagool not included. Install with /plugin install capo --marketplace MRdevX/capo. A ticket goes through plan, build, review, pull request and verify, and stops three times for your approval. 27 skills, 10 agents."></a>
+<a href="https://github.com/MRdevX/capo"><img src="assets/capo.svg" width="100%" alt="capo: your crew for Claude Code. Gabagool not included. Install with /plugin install capo --marketplace MRdevX/capo. A ticket goes through plan, build, review, pull request and verify, and stops three times for your approval."></a>
 
 A Claude Code plugin that takes a ticket from first read to pull request. It plans, builds
 test-first, reviews the change on four axes, opens the PR and checks the deploy, then **stops
