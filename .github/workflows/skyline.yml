@@ -19,13 +19,16 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: node scripts/fetch-contributions.mjs
+      - run: node scripts/fetch-capo-counts.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - run: node scripts/build.mjs
-      - name: Commit the refreshed skyline
+      - name: Commit the refreshed graphics
         run: |
           if git diff --quiet; then
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "chore(skyline): refresh contribution data"
+          git commit -am "chore(readme): refresh generated graphics"
           git push
